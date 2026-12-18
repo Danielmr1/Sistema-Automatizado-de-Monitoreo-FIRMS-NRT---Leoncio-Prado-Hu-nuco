@@ -108,3 +108,4 @@
 2026-12-16,05:31:06,2,,MODIS_NRT|VIIRS_SNPP_NRT|VIIRS_NOAA20_NRT,5,2,2,0,0,ok,2 focos guardados en histórico
 2026-12-16,20:43:58,2,,MODIS_NRT|VIIRS_SNPP_NRT|VIIRS_NOAA20_NRT,5,2,2,0,0,ok,2 focos guardados en histórico
 2026-12-17,17:35:46,2,,MODIS_NRT|VIIRS_SNPP_NRT|VIIRS_NOAA20_NRT,4,0,0,0,0,sin_focos_en_aoi,"4 detecciones en el BBOX, 0 dentro de Leoncio Prado"
+2026-12-18,17:19:46,2,,MODIS_NRT|VIIRS_SNPP_NRT|VIIRS_NOAA20_NRT,0,0,0,0,0,sin_datos_fuente,"La API FIRMS no devolvió registros (revisar conectividad, MAP_KEY o rango de días)"
